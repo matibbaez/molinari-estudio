@@ -1,0 +1,173 @@
+---
+const navLinks = [
+  { name: 'Inicio', href: '#inicio' },
+  { name: 'Sobre Mí', href: '#perfil' },
+  { name: 'Especialidades', href: '#areas' },
+];
+---
+
+<header 
+  id="navbar" 
+  class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-transparent"
+>
+  <div class="container mx-auto px-6">
+    <div class="flex justify-between items-center h-20 md:h-24 transition-all duration-300" id="nav-container">
+      
+      <a href="#" class="relative z-50 flex items-center gap-3 group">
+        <div class="w-10 h-10 border border-primary flex items-center justify-center bg-transparent group-hover:bg-primary transition-colors duration-300">
+           <span class="font-serif text-xl text-primary group-hover:text-paper transition-colors">M</span>
+        </div>
+        
+        <div class="flex flex-col">
+          <h1 class="font-sans font-bold text-lg tracking-widest text-primary leading-none">
+            MOLINARI
+          </h1>
+          <span class="font-sans text-[0.6rem] uppercase tracking-[0.2em] text-accent">
+            Abogada
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8">
+        {navLinks.map((link) => (
+          <a 
+            href={link.href} 
+            class="text-sm uppercase tracking-widest text-primary/80 hover:text-accent transition-colors duration-300 font-medium"
+          >
+            {link.name}
+          </a>
+        ))}
+        
+        <a 
+          href="https://instagram.com/estudiojuridicomolinari" 
+          target="_blank"
+          class="px-6 py-2 bg-accent text-white text-xs font-bold uppercase tracking-widest hover:bg-accent-dark transition-colors rounded-sm shadow-md"
+        >
+          Consultar por DM
+        </a>
+      </nav>
+
+      <button id="menu-toggle" class="md:hidden relative z-50 w-10 h-10 flex flex-col justify-center items-end gap-1.5 group focus:outline-none p-1" aria-label="Abrir menú">
+        <span class="w-8 h-0.5 bg-primary transition-all duration-300 group-[.is-active]:-rotate-45 group-[.is-active]:translate-y-2 group-[.is-active]:bg-primary"></span>
+        <span class="w-6 h-0.5 bg-primary transition-all duration-300 group-[.is-active]:opacity-0"></span>
+        <span class="w-8 h-0.5 bg-primary transition-all duration-300 group-[.is-active]:rotate-45 group-[.is-active]:-translate-y-2 group-[.is-active]:bg-primary"></span>
+      </button>
+
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="fixed inset-0 bg-paper z-40 flex flex-col justify-center items-center opacity-0 pointer-events-none transition-all duration-300">
+    <div class="absolute inset-0 bg-gradient-to-b from-white/50 to-transparent pointer-events-none"></div>
+
+    <nav class="flex flex-col items-center gap-10 relative z-10">
+      {navLinks.map((link) => (
+        <a 
+          href={link.href} 
+          class="mobile-link text-3xl font-serif text-primary hover:text-accent transition-transform hover:scale-105 active:scale-95"
+        >
+          {link.name}
+        </a>
+      ))}
+      
+      <div class="w-16 h-px bg-primary/20"></div>
+
+      <a 
+        href="https://instagram.com/estudiojuridicomolinari" 
+        target="_blank"
+        class="mobile-link px-8 py-4 bg-primary text-white uppercase tracking-widest text-sm shadow-lg hover:bg-accent transition-colors"
+      >
+        Instagram
+      </a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  const navContainer = document.getElementById('nav-container');
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  
+  let isMenuOpen = false;
+
+  // Función Centralizada
+  function updateNavbarAppearance() {
+    if (!navbar || !navContainer) return;
+
+    // 1. SI EL MENÚ ESTÁ ABIERTO:
+    if (isMenuOpen) {
+      // TRUCO: Quitamos la duración para que el cambio a transparente sea INSTANTÁNEO
+      navbar.classList.remove('duration-300');
+      navbar.classList.add('duration-0');
+
+      navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-sm');
+      navbar.classList.add('bg-transparent', 'border-transparent');
+      
+      navContainer.classList.remove('h-20');
+      navContainer.classList.add('h-24');
+      return;
+    }
+
+    // 2. SI EL MENÚ ESTÁ CERRADO (Scroll normal):
+    // Devolvemos la suavidad para el scroll
+    navbar.classList.remove('duration-0');
+    navbar.classList.add('duration-300');
+
+    if (window.scrollY > 20) {
+      navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-sm');
+      navbar.classList.remove('bg-transparent', 'border-transparent');
+      navContainer.classList.remove('h-24');
+      navContainer.classList.add('h-20');
+    } else {
+      navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-sm');
+      navbar.classList.add('bg-transparent', 'border-transparent');
+      navContainer.classList.remove('h-20');
+      navContainer.classList.add('h-24');
+    }
+  }
+
+  // Evento Scroll
+  window.addEventListener('scroll', () => {
+    if (!isMenuOpen) updateNavbarAppearance();
+  });
+
+  // Lógica del Menú Móvil
+  if (menuToggle && mobileMenu) {
+    menuToggle.addEventListener('click', () => {
+      isMenuOpen = !isMenuOpen;
+      menuToggle.classList.toggle('is-active');
+      
+      if (isMenuOpen) {
+        // AL ABRIR:
+        updateNavbarAppearance(); // Se hace transparente al instante (gracias al duration-0)
+        
+        mobileMenu.classList.remove('opacity-0', 'pointer-events-none');
+        document.body.style.overflow = 'hidden'; 
+      } else {
+        // AL CERRAR:
+        mobileMenu.classList.add('opacity-0', 'pointer-events-none');
+        document.body.style.overflow = ''; 
+        
+        // Esperamos un poquito a que el menú desaparezca antes de devolver el color a la barra
+        // Esto evita que la barra blanca aparezca de golpe encima del menú mientras se cierra
+        setTimeout(() => {
+            if (!isMenuOpen) updateNavbarAppearance();
+        }, 300);
+      }
+    });
+    
+    // Cerrar al clickear enlaces
+    document.querySelectorAll('.mobile-link').forEach(l => {
+      l.addEventListener('click', () => {
+          isMenuOpen = false;
+          menuToggle.classList.remove('is-active');
+          mobileMenu.classList.add('opacity-0', 'pointer-events-none');
+          document.body.style.overflow = '';
+          
+          setTimeout(() => {
+             updateNavbarAppearance();
+          }, 300);
+      })
+    });
+  }
+</script>

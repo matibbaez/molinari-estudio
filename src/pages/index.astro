@@ -1,0 +1,410 @@
+---
+import Navbar from '../components/Navbar.astro';
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Estudio Jurídico Molinari | Abogada Laboral y Accidentes">
+  
+  <Navbar />
+
+  <header id="inicio" class="relative pt-24 pb-12 md:pt-32 md:pb-20 md:min-h-screen flex items-center overflow-hidden">
+    <div class="absolute top-0 right-0 w-[80vw] md:w-[50vw] h-full bg-gradient-to-l from-white/60 to-transparent pointer-events-none"></div>
+    
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+        
+        <div class="order-1 md:order-2 flex justify-center reveal-on-scroll relative mb-6 md:mb-0">
+           <div class="absolute inset-0 bg-accent rounded-tr-[80px] rounded-bl-[40px] rotate-3 scale-95 -z-10 translate-x-3 translate-y-3 opacity-80 md:rounded-tr-[100px] md:rounded-bl-[50px]"></div>
+           
+           <img 
+             src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop" 
+             alt="Dra. Belén Molinari" 
+             class="relative w-full max-w-[300px] md:max-w-md h-[350px] md:h-[500px] object-cover rounded-tr-[80px] rounded-bl-[40px] md:rounded-tr-[100px] md:rounded-bl-[50px] shadow-xl grayscale-20 mx-auto"
+           />
+        </div>
+
+        <div class="order-2 md:order-1 reveal-on-scroll text-center md:text-left">
+          <span class="text-accent font-bold tracking-[0.2em] uppercase text-xs mb-3 block">
+            — Defensa de Derechos
+          </span>
+          
+          <h1 class="text-4xl md:text-7xl font-serif text-primary leading-[1.1] mb-5 md:mb-6">
+            Trayectoria, <br class="hidden md:block">
+            Misión y <br class="md:hidden">
+            <span class="italic font-light opacity-80">Enfoque Humano.</span>
+          </h1>
+          
+          <p class="text-primary/80 text-base md:text-xl font-light leading-relaxed mb-8 max-w-lg mx-auto md:mx-0 md:border-l-2 md:border-accent md:pl-6">
+            Especialista en <strong>Derecho Laboral</strong> y <strong>Accidentes</strong>. 
+            Te acompaño en el proceso de reclamo con claridad y compromiso.
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+            <a href="https://instagram.com/estudiojuridicomolinari" class="px-8 py-4 bg-primary text-white font-bold tracking-wide hover:bg-accent transition-colors shadow-lg rounded-sm text-sm md:text-base">
+              Contactar Abogada
+            </a>
+            <a href="#areas" class="px-8 py-4 border border-primary text-primary font-medium hover:bg-primary hover:text-white transition-colors rounded-sm text-sm md:text-base">
+              Ver Especialidades
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <section id="perfil" class="py-20 md:py-28 bg-white overflow-hidden relative">
+    <div class="absolute top-0 left-0 w-64 h-64 bg-paper rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 opacity-60"></div>
+
+    <div class="container mx-auto px-6 relative z-10">
+       <div class="grid lg:grid-cols-2 gap-12 md:gap-20 items-center">
+          
+          <div class="reveal-on-scroll text-center lg:text-left">
+             <span class="text-accent font-bold tracking-[0.2em] uppercase text-xs mb-4 block">Sobre Mí</span>
+             <h2 class="text-3xl md:text-5xl font-serif text-primary mb-6 md:mb-8 leading-tight">
+               Más que una abogada, <br>
+               <span class="italic text-accent">tu aliada estratégica.</span>
+             </h2>
+             
+             <div class="prose prose-brown text-gray-600 mb-8 md:mb-10 text-base md:text-lg font-light leading-relaxed mx-auto lg:mx-0">
+               <p class="mb-4">
+                 Soy la <strong>Dra. María Belén Molinari</strong>. Entendí desde temprano que el derecho no se trata solo de leyes y expedientes, sino de <strong>historias de vida</strong> que necesitan ser escuchadas y defendidas.
+               </p>
+               <p>
+                 Mi misión es romper con la frialdad tradicional de los estudios jurídicos. Te ofrezco un trato directo, sin tecnicismos innecesarios y con una estrategia clara desde el día uno para proteger tu indemnización o tu salud.
+               </p>
+             </div>
+
+             <div class="font-serif italic text-2xl text-primary opacity-80 mt-8 transform -rotate-2">
+               Dra. Belén Molinari
+             </div>
+          </div>
+
+          <div class="reveal-on-scroll relative">
+             <div class="bg-paper p-8 md:p-12 rounded-tr-[80px] rounded-bl-[40px] relative z-10">
+                <span class="absolute top-4 left-6 text-6xl font-serif text-primary opacity-10">“</span>
+                
+                <h3 class="text-xl font-serif text-primary mb-8 font-bold text-center lg:text-left pl-4">Pilares de mi trabajo</h3>
+                
+                <ul class="space-y-6">
+                   <li class="flex items-start gap-4">
+                      <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-accent shrink-0 shadow-sm mt-1">
+                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                      </div>
+                      <div>
+                         <h4 class="font-bold text-primary text-base">Honestidad Brutal</h4>
+                         <p class="text-sm text-gray-600 mt-1">No prometo resultados mágicos. Te digo la viabilidad real de tu caso desde la primera consulta.</p>
+                      </div>
+                   </li>
+                   <li class="flex items-start gap-4">
+                      <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-accent shrink-0 shadow-sm mt-1">
+                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                      </div>
+                      <div>
+                         <h4 class="font-bold text-primary text-base">Agilidad Digital</h4>
+                         <p class="text-sm text-gray-600 mt-1">Gestión 100% online y rápida. Tu tiempo vale, y el mío también. Consultas vía DM o WhatsApp.</p>
+                      </div>
+                   </li>
+                   <li class="flex items-start gap-4">
+                      <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-accent shrink-0 shadow-sm mt-1">
+                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                      </div>
+                      <div>
+                         <h4 class="font-bold text-primary text-base">Empatía Real</h4>
+                         <p class="text-sm text-gray-600 mt-1">Entiendo la angustia de un despido o un accidente. Aquí encontrarás contención humana.</p>
+                      </div>
+                   </li>
+                </ul>
+             </div>
+             
+             <div class="absolute inset-0 border-2 border-accent rounded-tr-[80px] rounded-bl-[40px] translate-x-4 translate-y-4 -z-0 hidden md:block"></div>
+          </div>
+
+       </div>
+    </div>
+  </section>
+
+  <section id="areas" class="py-24 bg-[#EBE5D9] relative overflow-hidden">
+    
+    <div class="absolute top-10 right-0 pointer-events-none select-none opacity-5">
+      <span class="text-[10rem] md:text-[15rem] font-serif font-bold text-[#4A3B32] leading-none">
+        LEGAL
+      </span>
+    </div>
+
+    <div class="container mx-auto px-6 relative z-10">
+      
+      <div class="max-w-2xl mb-16 reveal-on-scroll">
+        <span class="text-[#7A8B69] font-bold tracking-widest uppercase text-xs mb-3 block">
+          — Soluciones Jurídicas
+        </span>
+        <h2 class="text-4xl md:text-5xl font-serif text-[#4A3B32] leading-tight mb-6">
+          Defensa especializada <br>
+          <span class="italic font-light text-[#7A8B69]">donde más lo necesitás.</span>
+        </h2>
+        <p class="text-[#4A3B32]/70 text-lg font-light">
+          No soy un estudio "todo terreno". Me enfoco exclusivamente en defender al trabajador y al accidentado para garantizar la máxima indemnización posible.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <article class="group relative bg-white p-10 shadow-sm hover:shadow-2xl transition-all duration-500 rounded-tr-[60px] rounded-bl-[30px] border border-transparent hover:border-[#7A8B69]/30 overflow-hidden reveal-on-scroll">
+           <div class="absolute inset-0 bg-[#7A8B69] translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out z-0"></div>
+           
+           <div class="relative z-10">
+             <div class="w-16 h-16 bg-[#EBE5D9] group-hover:bg-white/20 rounded-full flex items-center justify-center text-[#4A3B32] group-hover:text-white mb-8 transition-colors duration-500">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 008 4.07M3 15.364c.64-1.319 1-2.8 1-4.364 0-1.457.2-2.858.575-4.181m-3.2 4.181C.585 14.155 1.705 17.5 3.5 20m5.5-2.5h.01"></path></svg>
+             </div>
+             
+             <h3 class="text-2xl font-serif font-bold text-[#4A3B32] group-hover:text-white mb-2 transition-colors duration-300">Derecho Laboral</h3>
+             <p class="text-sm font-bold text-[#7A8B69] group-hover:text-[#EBE5D9] uppercase tracking-wider mb-6 transition-colors duration-300">¿Problemas en el trabajo?</p>
+             
+             <ul class="space-y-4 mb-8">
+               <li class="flex items-center gap-3 text-gray-600 group-hover:text-white/90 transition-colors duration-300">
+                 <span class="w-1.5 h-1.5 bg-[#7A8B69] group-hover:bg-white rounded-full"></span> Despidos (Con/Sin Causa)
+               </li>
+               <li class="flex items-center gap-3 text-gray-600 group-hover:text-white/90 transition-colors duration-300">
+                 <span class="w-1.5 h-1.5 bg-[#7A8B69] group-hover:bg-white rounded-full"></span> Trabajo en Negro
+               </li>
+               <li class="flex items-center gap-3 text-gray-600 group-hover:text-white/90 transition-colors duration-300">
+                 <span class="w-1.5 h-1.5 bg-[#7A8B69] group-hover:bg-white rounded-full"></span> Diferencias Salariales
+               </li>
+             </ul>
+
+             <span class="inline-flex items-center gap-2 text-[#4A3B32] group-hover:text-white font-bold text-sm border-b border-[#4A3B32] group-hover:border-white pb-1 transition-all duration-300">
+               Iniciar Reclamo <span class="group-hover:translate-x-1 transition-transform">→</span>
+             </span>
+           </div>
+        </article>
+
+        <article class="group relative bg-white p-10 shadow-sm hover:shadow-2xl transition-all duration-500 rounded-tr-[60px] rounded-bl-[30px] border border-transparent hover:border-[#7A8B69]/30 overflow-hidden reveal-on-scroll delay-100">
+           <div class="absolute inset-0 bg-[#7A8B69] translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out z-0"></div>
+           
+           <div class="relative z-10">
+             <div class="w-16 h-16 bg-[#EBE5D9] group-hover:bg-white/20 rounded-full flex items-center justify-center text-[#4A3B32] group-hover:text-white mb-8 transition-colors duration-500">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+             </div>
+             
+             <h3 class="text-2xl font-serif font-bold text-[#4A3B32] group-hover:text-white mb-2 transition-colors duration-300">Accidentes (ART)</h3>
+             <p class="text-sm font-bold text-[#7A8B69] group-hover:text-[#EBE5D9] uppercase tracking-wider mb-6 transition-colors duration-300">Tu salud no se negocia</p>
+             
+             <ul class="space-y-4 mb-8">
+               <li class="flex items-center gap-3 text-gray-600 group-hover:text-white/90 transition-colors duration-300">
+                 <span class="w-1.5 h-1.5 bg-[#7A8B69] group-hover:bg-white rounded-full"></span> Accidentes Laborales
+               </li>
+               <li class="flex items-center gap-3 text-gray-600 group-hover:text-white/90 transition-colors duration-300">
+                 <span class="w-1.5 h-1.5 bg-[#7A8B69] group-hover:bg-white rounded-full"></span> Enfermedades Profesionales
+               </li>
+               <li class="flex items-center gap-3 text-gray-600 group-hover:text-white/90 transition-colors duration-300">
+                 <span class="w-1.5 h-1.5 bg-[#7A8B69] group-hover:bg-white rounded-full"></span> Comisiones Médicas (SRT)
+               </li>
+             </ul>
+
+             <span class="inline-flex items-center gap-2 text-[#4A3B32] group-hover:text-white font-bold text-sm border-b border-[#4A3B32] group-hover:border-white pb-1 transition-all duration-300">
+               Consultar Caso <span class="group-hover:translate-x-1 transition-transform">→</span>
+             </span>
+           </div>
+        </article>
+
+        <article class="group relative bg-white p-10 shadow-sm hover:shadow-2xl transition-all duration-500 rounded-tr-[60px] rounded-bl-[30px] border border-transparent hover:border-[#7A8B69]/30 overflow-hidden reveal-on-scroll delay-200">
+           <div class="absolute inset-0 bg-[#7A8B69] translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out z-0"></div>
+           
+           <div class="relative z-10">
+             <div class="w-16 h-16 bg-[#EBE5D9] group-hover:bg-white/20 rounded-full flex items-center justify-center text-[#4A3B32] group-hover:text-white mb-8 transition-colors duration-500">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+             </div>
+             
+             <h3 class="text-2xl font-serif font-bold text-[#4A3B32] group-hover:text-white mb-2 transition-colors duration-300">In Itinere</h3>
+             <p class="text-sm font-bold text-[#7A8B69] group-hover:text-[#EBE5D9] uppercase tracking-wider mb-6 transition-colors duration-300">Camino al trabajo</p>
+             
+             <ul class="space-y-4 mb-8">
+               <li class="flex items-center gap-3 text-gray-600 group-hover:text-white/90 transition-colors duration-300">
+                 <span class="w-1.5 h-1.5 bg-[#7A8B69] group-hover:bg-white rounded-full"></span> Accidentes de Tránsito
+               </li>
+               <li class="flex items-center gap-3 text-gray-600 group-hover:text-white/90 transition-colors duration-300">
+                 <span class="w-1.5 h-1.5 bg-[#7A8B69] group-hover:bg-white rounded-full"></span> Reclamos a Seguros
+               </li>
+               <li class="flex items-center gap-3 text-gray-600 group-hover:text-white/90 transition-colors duration-300">
+                 <span class="w-1.5 h-1.5 bg-[#7A8B69] group-hover:bg-white rounded-full"></span> Indemnización Integral
+               </li>
+             </ul>
+
+             <span class="inline-flex items-center gap-2 text-[#4A3B32] group-hover:text-white font-bold text-sm border-b border-[#4A3B32] group-hover:border-white pb-1 transition-all duration-300">
+               Evaluar Accidente <span class="group-hover:translate-x-1 transition-transform">→</span>
+             </span>
+           </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="relative bg-primary pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden">
+    
+    <div class="absolute top-0 left-0 w-full overflow-hidden leading-[0]">
+      <svg class="relative block w-[calc(100%+1.3px)] h-[50px] md:h-[100px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="fill-[#EBE5D9]"></path>
+      </svg>
+    </div>
+
+    <div class="absolute top-1/2 right-0 w-[500px] h-[500px] bg-accent/5 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-[300px] h-[300px] bg-accent/5 rounded-full blur-[80px] translate-y-1/3 -translate-x-1/3 pointer-events-none"></div>
+
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-16 lg:gap-24">
+        
+        <div class="text-center lg:text-left max-w-2xl reveal-on-scroll">
+           <span class="inline-block py-1 px-3 rounded-full border border-accent/30 bg-accent/10 text-accent font-bold tracking-[0.15em] uppercase text-[10px] md:text-xs mb-6">
+             ¿Tenés dudas sobre tu caso?
+           </span>
+           
+           <h2 class="text-4xl md:text-6xl font-serif text-white mb-6 leading-none">
+             Tu tranquilidad empieza <br>
+             <span class="italic text-accent">con una consulta.</span>
+           </h2>
+           
+           <p class="text-white/70 text-lg md:text-xl font-light mb-10 leading-relaxed">
+             Analizo tu situación laboral o accidente sin compromiso. <br class="hidden md:block">
+             Respuestas claras, rápidas y 100% confidenciales.
+           </p>
+
+           <div class="flex flex-col md:flex-row items-center lg:items-start gap-6 text-sm text-white/60 justify-center lg:justify-start">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-accent">
+                   <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <span>Atención Online en CABA y GBA</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-accent">
+                   <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <span>Sin adelanto de gastos (A resultado)</span>
+              </div>
+           </div>
+        </div>
+
+        <div class="w-full max-w-sm flex flex-col gap-5 reveal-on-scroll delay-100">
+           
+           <a href="https://wa.me/5491100000000" target="_blank" class="group relative bg-accent hover:bg-[#EBE5D9] transition-all duration-300 p-1 rounded-full shadow-xl hover:shadow-2xl hover:scale-[1.02] transform">
+              <div class="flex items-center justify-between pl-6 pr-2 py-2">
+                 <div class="flex flex-col text-left">
+                    <span class="text-[10px] uppercase tracking-widest text-white/80 group-hover:text-primary font-bold transition-colors">Respuesta Rápida</span>
+                    <span class="text-xl font-serif text-white group-hover:text-primary font-bold transition-colors">Enviar WhatsApp</span>
+                 </div>
+                 <div class="w-14 h-14 bg-white/20 group-hover:bg-primary rounded-full flex items-center justify-center text-white transition-colors">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></path></svg>
+                 </div>
+              </div>
+           </a>
+
+           <a href="https://instagram.com/estudiojuridicomolinari" target="_blank" class="group border border-white/10 hover:border-white/30 hover:bg-white/5 transition-all duration-300 p-1 rounded-full flex items-center justify-between pl-6 pr-2 py-2">
+              <div class="flex flex-col text-left">
+                 <span class="text-[10px] uppercase tracking-widest text-white/50 group-hover:text-white font-bold transition-colors">Mensaje Directo</span>
+                 <span class="text-lg font-serif text-white/80 group-hover:text-white font-bold transition-colors">Instagram</span>
+              </div>
+              <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center text-white/50 group-hover:text-white group-hover:bg-white/10 transition-colors">
+                 <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.073 4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></path></svg>
+              </div>
+           </a>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#3d322b] pt-16 pb-8 text-[#EBE5D9] border-t border-[#3E2F28]">
+    <div class="container mx-auto px-6">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-16">
+        
+        <div class="flex flex-col items-center md:items-start text-center md:text-left">
+           <div class="w-12 h-12 border border-[#EBE5D9]/20 flex items-center justify-center mb-4 rounded-sm">
+               <span class="font-serif text-2xl text-[#EBE5D9]">M</span>
+           </div>
+           <h3 class="font-sans font-bold tracking-[0.2em] text-lg mb-2 text-white">MOLINARI</h3>
+           <p class="text-sm font-light opacity-60 leading-relaxed max-w-xs">
+             Defensa jurídica moderna y empática. Especialista en Derecho Laboral y Accidentes en CABA y GBA.
+           </p>
+        </div>
+
+        <div class="flex flex-col items-center md:items-start text-center md:text-left">
+           <h4 class="font-serif text-lg mb-6 text-white relative inline-block">
+             Navegación
+             <span class="absolute bottom-[-4px] left-1/2 md:left-0 -translate-x-1/2 md:translate-x-0 w-8 h-[1px] bg-accent"></span>
+           </h4>
+           <ul class="space-y-4 text-sm font-light opacity-80">
+             <li><a href="#inicio" class="hover:text-accent transition-colors block py-1">Inicio</a></li>
+             <li><a href="#perfil" class="hover:text-accent transition-colors block py-1">Sobre Mí</a></li>
+             <li><a href="#areas" class="hover:text-accent transition-colors block py-1">Especialidades</a></li>
+             <li><a href="#contacto" class="hover:text-accent transition-colors block py-1">Contacto</a></li>
+           </ul>
+        </div>
+
+        <div class="flex flex-col items-center md:items-start text-center md:text-left">
+           <h4 class="font-serif text-lg mb-6 text-white relative inline-block">
+             Servicios
+             <span class="absolute bottom-[-4px] left-1/2 md:left-0 -translate-x-1/2 md:translate-x-0 w-8 h-[1px] bg-accent"></span>
+           </h4>
+           <ul class="space-y-4 text-sm font-light opacity-80">
+             <li><a href="#" class="hover:text-accent transition-colors block py-1">Despidos Laborales</a></li>
+             <li><a href="#" class="hover:text-accent transition-colors block py-1">Accidentes ART</a></li>
+             <li><a href="#" class="hover:text-accent transition-colors block py-1">Trabajo no Registrado</a></li>
+             <li><a href="#" class="hover:text-accent transition-colors block py-1">Accidentes In Itinere</a></li>
+           </ul>
+        </div>
+
+        <div class="flex flex-col items-center md:items-start text-center md:text-left">
+           <h4 class="font-serif text-lg mb-6 text-white relative inline-block">
+             Contacto
+             <span class="absolute bottom-[-4px] left-1/2 md:left-0 -translate-x-1/2 md:translate-x-0 w-8 h-[1px] bg-accent"></span>
+           </h4>
+           <ul class="space-y-5 text-sm font-light opacity-80">
+             
+             <li class="flex flex-col md:flex-row items-center gap-3 group">
+               <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-colors">
+                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+               </div>
+               <span>Consultas Online</span>
+             </li>
+
+             <li class="flex flex-col md:flex-row items-center gap-3 group">
+               <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-colors">
+                 <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></path></svg>
+               </div>
+               <span>@estudiojuridicomolinari</span>
+             </li>
+             
+             <li class="flex flex-col md:flex-row items-center gap-3 group">
+                <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                </div>
+                <span>CABA y GBA</span>
+             </li>
+           </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-[#3E2F28] pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] md:text-xs font-light opacity-50">
+        <p class="order-2 md:order-1">&copy; 2024 Estudio Jurídico Molinari. Todos los derechos reservados.</p>
+        <p class="order-1 md:order-2 flex items-center gap-1">
+          Design by <span class="font-bold text-white tracking-widest">VisionPath</span>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+  
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal-on-scroll').forEach((el) => observer.observe(el));
+  </script>
+
+</Layout>
